@@ -19,7 +19,7 @@
 
 ### 方式一：导入技能包（推荐）
 
-1. 在 [Releases](../../releases) 下载 `罗老师小红书二创.zip`
+1. 在 [Releases](../../releases) 下载 `luolaoshi-xhs-rewrite-v1.2.0.zip`
 2. 打开 WorkBuddy → 技能中心 → 上传/导入，选择该 zip
 3. 新建会话即可触发
 
