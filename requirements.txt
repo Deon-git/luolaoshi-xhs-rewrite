@@ -1,0 +1,4 @@
+requests>=2.31.0
+Pillow>=10.0.0
+selenium>=4.20.0
+# wmr is an external CLI tool, not a pip dependency; see README.md.
